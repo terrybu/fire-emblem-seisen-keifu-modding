@@ -1,0 +1,9 @@
+*.sfc
+*.smc
+*.fig
+*.sav
+*.srm
+*.state*
+roms/
+__pycache__/
+.DS_Store
