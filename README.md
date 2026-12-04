@@ -11,6 +11,14 @@ Personal modding research for the original Japanese Fire Emblem: Genealogy of th
 - [ ] Prototype initiator-only +3 attack, then +10% attack power (先制攻撃補正).
 - [ ] Explore sprite recoloring, portraits and custom characters.
 
+## Current release: v0.37
+- Custom Arden (アーダン) portrait, corrected zoom and vertical alignment, verified in OpenEmu.
+- Two custom mouth animation frames verified in dialogue.
+- Battery save migration between versions tested.
+- Terrain changes remain intact.
+- Promotion-tree extraction is provisional: Arden's General/Shooter menu contradicts the preliminary interpretation.
+- Future: reusable portrait importer, save editor, class editor, Lance Master, initiator attack bonus.
+
 ## Workflow
 Keep original ROM and Binary baseline locally. Make incremental patches, check expected bytes before writing, and test each change in a fresh emulator session. Never commit ROMs or save files. No third-party patch redistribution without permission.
 
