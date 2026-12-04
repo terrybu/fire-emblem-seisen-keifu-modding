@@ -11,7 +11,14 @@ Personal modding research for the original Japanese Fire Emblem: Genealogy of th
 - [ ] Prototype initiator-only +3 attack, then +10% attack power (先制攻撃補正).
 - [ ] Explore sprite recoloring, portraits and custom characters.
 
-## Current release: v0.37
+## Current release: v0.41 (user-tested in OpenEmu)
+- Two level-20 allied ソードアーマー named テリー deploy on Turn 1 at (57,12) and (57,14).
+- Generic class portraits, iron swords and Arvis faction AI group 2.
+- Lex and Azelle retain their original Turn 2 arrival.
+- Build locally: `python tools/build_v041.py path/to/v037.sfc path/to/v041.sfc`.
+- See [reinforcement research](research/reinforcements.md).
+
+## Previous release: v0.37
 - Custom Arden (アーダン) portrait, corrected zoom and vertical alignment, verified in OpenEmu.
 - Two custom mouth animation frames verified in dialogue.
 - Battery save migration between versions tested.
